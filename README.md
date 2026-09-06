@@ -33,18 +33,18 @@ Led a team of five to win the Best Game prize at UQCS-2026 Hackathon, building a
 - Buffered terminal renderer with non-blocking input polling
 - Engine-free simulation core, runnable headless in tests
 
-### Orac
+### Orac [repo](https://github.com/jameswilmiller/orac)
 Currently working on a flaky test finding dev tool. Designing to run a test suite in controlled orders to expose order dependent tests, then bisects
 to exact culprit pair.
 
 **Why am I making this?** 
 Many companies have tools such as this built internally, however a reliable, runner agnostic dev tool that is open source does not exist.
 - 59 % of developers report dealing with flaky tests on a monthly basis: https://philmcminn.com/publications/parry2021.pdf
-- Flaky tests—which pass and fail on the same code version are a common and persistent issue in open-source projects, with studies showing they account for roughly 13% of failed continuous integration (CI) builds. https://www.sciencedirect.com/science/article/pii/S0164121223002327
+- Flaky tests which pass and fail on the same code version are a common and persistent issue in open-source projects, with studies showing they account for roughly 13% of failed continuous integration (CI) builds. https://www.sciencedirect.com/science/article/pii/S0164121223002327
 
 I believe making this tool would be extremely beneficial for diagnosing and fixing flaky tests across a number of open source repositories, and upon completion I plan to use the tool to identify flaky tests across 50+ well known open source repositories to evaluate.
 
-**Stack**: Go
+**Stack**: Go 
 
 **Building**:
 - Runner agnostic engine behind adapter interface, pytest implementation planned for v1, jest and Java are planned for later
