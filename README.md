@@ -54,4 +54,4 @@ I believe making this tool would be extremely beneficial for diagnosing and fixi
 - Engine will be property tested against a simulated runner with planted dependencies and injected noise
   
 ## Open Source  
-- [microsoft/vscode-pull-request-github #8840](https://github.com/microsoft/vscode-pull-request-github/pull/8840) — added a feature to easily compare commit SHAs in the commit tree, still awaiting review (first open source contribution!)
+- [microsoft/vscode-pull-request-github #8840](https://github.com/microsoft/vscode-pull-request-github/pull/8840) — added a feature to easily compare commit SHAs in the commit tree, (first open source contribution!)
